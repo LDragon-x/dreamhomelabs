@@ -3,7 +3,7 @@
 const $=q=>document.querySelector(q), all=(q,el=document)=>[...el.querySelectorAll(q)], root=document.documentElement;
 function read(key){try{return localStorage.getItem(key)}catch{return null}}
 function save(key,value){try{localStorage.setItem(key,value)}catch{}}
-let lang=read('labLang');
+let lang=new URLSearchParams(location.search).get('lang')||read('labLang');
 if(!Object.hasOwn(window.copy,lang))lang='en';
 const strings=()=>window.copy[lang];
 function label(element,key){
@@ -126,7 +126,22 @@ function showPage(id){
 $('#dismiss').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 all('[data-open]').forEach(b=>b.onclick=()=>showPage(b.dataset.open));
-all('.brand').forEach(b=>b.onclick=e=>{
+$('.funding-trigger').onclick=e=>{if(trigger(e.currentTarget,5))showPage('funding')};
+$('#resident').onclick=()=>{
+  const {t,link}=labSpace(lang);
+  const remarks=[strings().lineFish,strings().wake,
+    t('Working. Please do not disturb. Especially you, Xiao, at 3 a.m.','正在工作，请勿打扰。尤其是凌晨三点的小黄。','Bitte nicht stören. Das gilt vor allem für Xiao um drei Uhr morgens.','作業中です。特に午前3時の小黄、起こさないでね。'),
+    t('Shuffle the shelf. Does the answer still hold?','把货架顺序换换，答案还一样吗？','Sortier das Regal neu. Stimmt die Antwort noch?','棚を並べ替えても、答えは同じかな？')];
+  const i=Math.floor(Math.random()*remarks.length),fish=i===0||i===3;
+  showPage('letter');
+  $('#panel h2').textContent=fish?strings().yu:strings().zhi;
+  const quote=$('#panel blockquote')||$('#panel p');
+  quote.textContent=remarks[i];
+  const a=document.createElement('a');a.href=link(fish?'fish':'zhizhi');a.className='link';
+  a.textContent=labSpace(lang).labels[fish?'fish':'zhizhi']+' ↗';$('#panel').append(a);
+  if(!fish){$('#panel svg')?.remove();$('#panel small')?.remove()}
+};
+all('header .brand').forEach(b=>b.onclick=e=>{
   if(trigger(b,7)){e.preventDefault();showPage('origin')}
 });
 $('#window').onclick=e=>{if(trigger(e.currentTarget,3)){showPage('study');wake()}};

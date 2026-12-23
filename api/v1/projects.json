@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "languages": [
+    "en",
+    "zh",
+    "de",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "wsdm2027",
+      "en": {
+        "title": "WSDM Cup 2027",
+        "status": "In progress",
+        "summary": "Our entry explores how a small language model can use earlier attempts to solve tasks in simulated homes, online stores, and question answering.",
+        "question": "Testing recovery from repeated mistakes and checking whether improvements carry over to new tasks."
+      },
+      "zh": {
+        "title": "WSDM Cup 2027",
+        "status": "进行中",
+        "summary": "我们用小型语言模型参赛，探索它如何借鉴之前的尝试，完成模拟家务、网购和问答任务。",
+        "question": "测试智能体反复犯错后能否走出困境，以及换个任务后能否保持进步。"
+      },
+      "de": {
+        "title": "WSDM Cup 2027",
+        "status": "In Arbeit",
+        "summary": "Für den Wettbewerb untersuchen wir, wie ein kleines Sprachmodell frühere Versuche nutzen kann, um in simulierten Haushalten Aufgaben zu erledigen, online einzukaufen und Fragen zu beantworten.",
+        "question": "Wir prüfen, wie der Agent aus einer Fehlerschleife herausfindet und ob Fortschritte auch bei neuen Aufgaben Bestand haben."
+      },
+      "ja": {
+        "title": "WSDM Cup 2027",
+        "status": "進行中",
+        "summary": "仮想の家庭での家事、オンラインでの買い物、質問応答に、小規模言語モデルが過去の試行をどう生かせるかを探ります。",
+        "question": "同じ誤りを繰り返す状態から抜け出せるか、改善の効果が新しい課題にも及ぶかを検証しています。"
+      }
+    },
+    {
+      "id": "experience",
+      "en": {
+        "title": "Experience library",
+        "status": "Prototype",
+        "summary": "A collection of short, searchable records of how an agent ran into trouble and what finally helped.",
+        "question": "Separating reusable lessons from fixes that only work in one environment."
+      },
+      "zh": {
+        "title": "经验库",
+        "status": "原型",
+        "summary": "把智能体踩过的坑和最后管用的办法，写成一条条可以检索的短记录。",
+        "question": "分清哪些经验可以复用，哪些办法只在特定环境里管用。"
+      },
+      "de": {
+        "title": "Erfahrungssammlung",
+        "status": "Prototyp",
+        "summary": "Kurze, durchsuchbare Einträge halten fest, wo ein Agent ins Stocken geriet und was ihm schließlich half.",
+        "question": "Wir unterscheiden zwischen übertragbaren Erkenntnissen und Lösungen, die nur in einer bestimmten Umgebung funktionieren."
+      },
+      "ja": {
+        "title": "経験ライブラリ",
+        "status": "試作段階",
+        "summary": "エージェントがどこでつまずき、何が解決の糸口になったのか。短い記録にまとめ、検索できるようにします。",
+        "question": "ほかの場面でも生かせる教訓と、特定の環境でしか通用しない対処法を切り分けています。"
+      }
+    },
+    {
+      "id": "assistant",
+      "en": {
+        "title": "Personal assistant",
+        "status": "Prototype",
+        "summary": "A personal workspace for keeping ideas, routines, and long-running projects in view.",
+        "question": "Designing controls for what gets saved, when it resurfaces, and how the user can correct it."
+      },
+      "zh": {
+        "title": "个人助理",
+        "status": "原型",
+        "summary": "在你的专属工作区里，随时回顾一闪而过的想法、日常习惯和长期项目的进展。",
+        "question": "设计记忆管理功能，让用户决定留下什么、何时再提起，也能随时纠正记错的内容。"
+      },
+      "de": {
+        "title": "Persönlicher Assistent",
+        "status": "Prototyp",
+        "summary": "Ein persönlicher Arbeitsbereich, um Ideen, Gewohnheiten und langfristige Projekte im Blick zu behalten.",
+        "question": "Wir entwerfen Funktionen, mit denen man bestimmt, was gespeichert und wann es wieder angezeigt wird. Auch Korrekturen sollen möglich sein."
+      },
+      "ja": {
+        "title": "パーソナルアシスタント",
+        "status": "試作段階",
+        "summary": "ふと思いついたアイデアも、日々の習慣も、長期にわたるプロジェクトも見渡せる、自分のための作業空間です。",
+        "question": "何を保存し、いつ再び表示するかを利用者が選べて、記録も自分で訂正できる仕組みを設計しています。"
+      }
+    }
+  ]
+}

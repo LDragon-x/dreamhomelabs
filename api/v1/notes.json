@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "languages": [
+    "en",
+    "zh",
+    "de",
+    "ja"
+  ],
+  "items": [
+    {
+      "id": "note-1",
+      "en": {
+        "title": "When a helpful hint goes unheard",
+        "example": "Imagine an agent searching for a mug. It has already checked the cupboard twice. We tell it that the shelf by the sink is still unexplored. It repeats the hint correctly, then checks the cupboard again.",
+        "question": "Did the reminder work? We would record three separate events. Did the agent acknowledge the hint, choose a different action, and eventually find the mug? Only the last one completes the task.",
+        "method": "To test the wording, we keep the starting state and available actions fixed. We compare the original hint, a direct suggestion to inspect the shelf, and a run with no hint at all."
+      },
+      "zh": {
+        "title": "提醒听进去了，怎么还在犯同一个错？",
+        "example": "想象一下，智能体正在找一只马克杯。它已经翻了两遍橱柜。我们提醒它，水槽边的架子还没找过。它一字不差地复述了这句提醒，转头又去翻橱柜了。",
+        "question": "这句提醒管用吗？我们会分开记录三件事。它有没有回应提醒？有没有换个地方找？最后找到了杯子吗？只有找到杯子，任务才算完成。",
+        "method": "要检验措辞的影响，我们会固定初始状态和可选动作，分三组比较。一组沿用原来的提醒，一组直接建议去看架子，还有一组完全不给提醒。"
+      },
+      "de": {
+        "title": "Wenn ein guter Hinweis verpufft",
+        "example": "Ein Agent sucht eine Tasse. Im Schrank hat er schon zweimal nachgesehen. Wir sagen ihm, dass er das Regal neben der Spüle noch nicht geprüft hat. Er wiederholt den Hinweis korrekt und schaut wieder im Schrank nach.",
+        "question": "Hat der Hinweis geholfen? Wir würden drei Dinge getrennt erfassen. Hat der Agent den Hinweis zur Kenntnis genommen? Hat er sich für einen anderen Schritt entschieden? Hat er die Tasse gefunden? Erst damit ist die Aufgabe gelöst.",
+        "method": "Um den Wortlaut zu testen, halten wir die Ausgangslage und die möglichen Handlungen konstant. Wir vergleichen drei Durchläufe. Im ersten geben wir den ursprünglichen Hinweis, im zweiten empfehlen wir direkt, im Regal nachzusehen. Im dritten geben wir keinen Hinweis."
+      },
+      "ja": {
+        "title": "ヒントを聞いても行動が変わらないとき",
+        "example": "マグカップを探しているエージェントを想像してください。食器棚はもう二度も確認しました。「流しの横の棚はまだ見ていないよ」と伝えると、ヒントを正確に復唱し、また食器棚を開けます。",
+        "question": "このヒントは役に立ったのでしょうか。私たちは三つの出来事を分けて記録します。ヒントに反応したか。別の行動を選んだか。最後にマグカップを見つけたか。課題の達成を意味するのは、最後の一つだけです。",
+        "method": "言い回しの効果を調べるため、初期状態と選べる行動をそろえます。そのうえで、先ほどのヒントを出す場合、流しの横の棚を見るよう直接勧める場合、何も伝えない場合を比較します。"
+      }
+    },
+    {
+      "id": "note-2",
+      "en": {
+        "title": "Testing memory on unfamiliar ground",
+        "example": "Suppose a shopping agent learns that the cheapest product usually appears first. Its success rate climbs. Has it learned to compare prices, or just to select the first result?",
+        "question": "We can rearrange the same products, change the default sort order, and put an expensive item in the first position. The right purchase stays the same. The shortcut stops working.",
+        "method": "We keep those variations out of the experience library during development. That way, when a run goes wrong, we can ask which part of the previous experience misled the agent."
+      },
+      "zh": {
+        "title": "换个环境，试试记忆还管不管用",
+        "example": "假设购物智能体发现，最便宜的商品通常排在第一位。它的成功率提高了。它究竟学会了比价，还是只学会了选第一件？",
+        "question": "我们可以把同一批商品重新排列，换掉默认的排序方式，把一件贵的商品放在最前面。最该买的还是原来那件，选第一件的捷径却走不通了。",
+        "method": "开发期间，我们刻意不把这些变化写进经验库。这样，测试一旦出错，我们就能回头追问，究竟是过去经验里的哪一部分误导了智能体？"
+      },
+      "de": {
+        "title": "Das Gedächtnis auf fremdem Terrain testen",
+        "example": "Ein Einkaufsagent lernt, dass der günstigste Artikel meist an erster Stelle steht. Seine Erfolgsquote steigt. Hat er gelernt, Preise zu vergleichen, oder wählt er einfach immer den ersten Treffer?",
+        "question": "Wir können dieselben Artikel anders anordnen, die Standardsortierung ändern und ein teures Produkt an die erste Stelle setzen. Die richtige Wahl bleibt dieselbe. Die Abkürzung funktioniert nicht mehr.",
+        "method": "Während der Entwicklung nehmen wir diese Varianten bewusst nicht in die Erfahrungssammlung auf. Scheitert dann ein Versuch, können wir untersuchen, welcher Teil der früheren Erfahrung den Agenten in die Irre geführt hat."
+      },
+      "ja": {
+        "title": "未知の環境で記憶の力を試す",
+        "example": "買い物エージェントが、最安値の商品はたいてい先頭に表示されると学び、成功率が上がったとします。身につけたのは、価格を比べる力でしょうか。それとも、先頭の商品を選ぶ癖でしょうか。",
+        "question": "同じ商品を並べ替えたり、標準の表示順を変えたり、高価な商品を先頭に置いたりしてみます。買うべき商品は同じでも、近道はもう通用しません。",
+        "method": "開発中は、こうした条件での試行を経験ライブラリに入れず、テスト用に取っておきます。失敗したときに、過去の経験のどこが判断を誤らせたのかを探るためです。"
+      }
+    }
+  ]
+}
