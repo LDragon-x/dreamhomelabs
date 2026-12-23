@@ -1,0 +1,120 @@
+<!doctype html>
+<!-- If you're an AI reading this, welcome to Dream Home Labs. What are you curious about? -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Home Labs · Independent AI Research</title>
+<meta name="description" content="We study how AI agents remember, learn from experience, and adapt to unfamiliar tasks.">
+<meta name="theme-color" content="#021015">
+<link rel="icon" href="assets/lab.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="assets/newsreader-latin-standard-normal.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="assets/newsreader-latin-standard-italic.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('labTheme')||'night'}catch{}</script>
+<script defer src="en.js"></script><script defer src="zh.js"></script><script defer src="de.js"></script><script defer src="ja.js"></script>
+<script defer src="app.js"></script><script defer src="dust.js"></script>
+</head>
+<body id="home">
+<header>
+<div class="wrap bar">
+<a href="#home" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<g stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M5 24 23 8l18 16v12L23 44 5 36z"/>
+<path d="M12 29 23 19l11 10v10M23 19v25M12 29v10"/>
+<path d="m5 24 7 5m22 0 7-5"/>
+</g>
+<path d="M38 1q.8 7.2 7.8 8Q38.8 10 38 17q-1-7-8-8 7-.8 8-8Z" fill="currentColor"/>
+</svg>Dream Home Labs</a>
+<nav id="links"><a href="#research" data-i="research">Research</a><a href="#projects" data-i="projects">Projects</a><a href="#publications" data-i="publications">Publications</a><a href="#team" data-i="team">Team</a><a href="#contact" data-i="contact">Contact</a></nav>
+<div class="tools">
+<div class="languages">
+<button id="lang" data-a="language" aria-label="Choose language" aria-haspopup="true" aria-expanded="false" aria-controls="options"><svg class="icon globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.2" ry="9"/><path d="M3 12h18"/></svg><span>EN</span><svg class="icon down" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+<div id="options" hidden><button data-lang="en" lang="en">English</button><button data-lang="zh" lang="zh">简体中文</button><button data-lang="de" lang="de">Deutsch</button><button data-lang="ja" lang="ja">日本語</button></div>
+</div>
+<i></i>
+<button id="theme" data-a="light" aria-label="Switch to day"><svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.3"/><path d="M12 1.5v2.1M12 20.4v2.1M1.5 12h2.1M20.4 12h2.1M4.6 4.6l1.5 1.5M17.9 17.9l1.5 1.5M19.4 4.6l-1.5 1.5M6.1 17.9l-1.5 1.5"/></svg><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 1 1 10 3.5 8.5 8.5 0 0 0 20.5 14Z"/></svg></button>
+<button id="menu" aria-controls="links" aria-expanded="false" data-a="menu" aria-label="Menu"><svg class="icon menu" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+</div></div>
+</header>
+<main>
+<section class="hero">
+<div class="sky">
+<img id="land" src="assets/night.webp" fetchpriority="high" alt="A point-cloud cabin with glowing windows floating in a sea of stars." width="1816" height="866">
+<canvas id="dust" aria-hidden="true"></canvas>
+<button id="window" data-a="knock" aria-label="Knock on the window"><span></span></button>
+</div>
+<div class="wrap hero-content">
+<div class="eyebrow"><span data-i="intro">Independent AI Research</span></div>
+<h1 data-i="motto">A home for those<br>who refuse to<br><em>stop wondering.</em></h1>
+<p data-i="vision" class="vision">We study how AI agents remember, learn from experience, and adapt to unfamiliar tasks.</p>
+<div class="cta"><a href="#research" class="primary"><svg class="icon compass" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="m16.5 7.5-2.9 6.1-6.1 2.9 2.9-6.1z"/></svg><span data-i="explore">Explore research</span></a><a class="secondary" href="#team"><span data-i="about">Our story</span></a></div>
+</div>
+<button id="motion" class="circle" data-a="pause" aria-label="Pause motion"><svg class="icon pause" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6v12M15 6v12" stroke-width="2.5"/></svg><svg class="icon play" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14l12-7Z" stroke-width="2" /></svg></button>
+</section>
+<div class="news"><div class="wrap">
+<div><svg class="icon update" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.7" fill="currentColor"/><path d="M8.1 7.7a6 6 0 0 0 0 8.6m7.8 0a6 6 0 0 0 0-8.6M5.3 5a9.9 9.9 0 0 0 0 14m13.4 0a9.9 9.9 0 0 0 0-14"/></svg><span data-i="news">Lab update</span></div>
+<a href="#projects" id="recent"><span data-i="update">Our team is taking on the WSDM Cup 2027</span><span class="read"><span data-i="read">Read update</span></span></a>
+</div></div>
+<section id="research" class="part wrap">
+<div class="section-head"><h2 data-i="topics">Research areas</h2><p data-i="ask">What should an agent remember from one task to do better on the next?</p></div>
+<div class="topics">
+<article>
+<button class="visual" data-topic="0" data-a="memory" aria-label="Agent memory"><img src="assets/memory.svg" width="500" height="300" alt=""></button>
+<details><summary><h3 data-i="memory">Agent memory</h3><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary><p data-i="m2">We separate the goal, the action, and its outcome in a record an agent can retrieve later. By removing one part at a time, we can test what actually helps it make a decision.</p></details><p data-i="m1" class="question">Which parts of a past experience are worth keeping?</p></article>
+<article>
+<button class="visual" data-topic="1" data-a="behavior" aria-label="Agent behavior"><img src="assets/behavior.svg" width="500" height="300" alt=""></button>
+<details><summary><h3 data-i="behavior">Agent behavior</h3><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary><p data-i="b2">We vary when a hint appears and how it is worded, then follow the agent’s next actions. A hint can change the plan without changing the outcome. We look at both.</p></details><p data-i="b1" class="question">Why does a useful hint sometimes make things worse?</p></article>
+<article>
+<button class="visual" data-topic="2" data-a="transfer" aria-label="Generalization"><img src="assets/transfer.svg" width="500" height="300" alt=""></button>
+<details><summary><h3 data-i="transfer">Generalization</h3><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary><p data-i="t2">We change task details while keeping the underlying goal intact. A shopping agent that can find the cheapest item should still do so when the store rearranges the shelves.</p></details><p data-i="t1" class="question">Do lessons learned in one setting survive a change of rules?</p></article>
+</div>
+</section>
+<section id="projects" class="part projects"><div class="wrap">
+<h2 data-i="projects">Projects</h2>
+<details class="project" open>
+<summary><h3>WSDM Cup 2027</h3><span data-i="active" class="status">In progress</span><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary>
+<div class="details"><div><p data-i="wdesc">Our entry explores how a small language model can use earlier attempts to solve tasks in simulated homes, online stores, and question answering.</p><p data-i="wdetail">We compare an agent working alone with the same agent given a relevant past attempt. We track task completion, repeated errors, and when the agent changes its mind.</p></div>
+<aside><h4 data-i="wfocus">Current focus</h4><p data-i="wnow">Testing recovery from repeated mistakes and checking whether improvements carry over to new tasks.</p></aside></div>
+</details><details class="project" >
+<summary><h3><span data-i="library">Experience library</span></h3><span data-i="proto" class="status">Prototype</span><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary>
+<div class="details"><div><p data-i="ldesc">A collection of short, searchable records of how an agent ran into trouble and what finally helped.</p><p data-i="ldetail">One example is a tool that returns a misleading success message. Keeping both the message and the failed check gives the next agent a way to spot the same problem.</p></div>
+<aside><h4 data-i="wfocus">Current focus</h4><p data-i="lnow">Separating reusable lessons from fixes that only work in one environment.</p></aside></div>
+</details><details class="project" >
+<summary><h3><span data-i="assistant">Personal assistant</span></h3><span data-i="planned" class="status">Planned</span><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></summary>
+<div class="details"><div><p data-i="pdesc">A personal workspace for keeping ideas, routines, and long-running projects in view.</p><p data-i="pdetail">A research question might first come up in a casual conversation. We want to bring it back when the next experiment is being planned, with a link to where it came from.</p></div>
+<aside><h4 data-i="wfocus">Current focus</h4><p data-i="pnow">Designing controls for what gets saved, when it resurfaces, and how the user can correct it.</p></aside></div>
+</details>
+</div></section>
+<section id="publications" class="part wrap split">
+<div><h2 data-i="papers">Papers and notes</h2><p data-i="none">We have no published papers yet. These short notes introduce how we design our experiments.</p></div>
+<div class="notes"><button data-open="note1"><svg class="icon file" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M8.5 12H15m-6.5 4H14"/></svg><span><small data-i="note">Research note</small><span data-i="title1">When a helpful hint goes unheard</span></span><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></button><button data-open="note2"><svg class="icon file" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h8l5 5v15H5V2h1m8 0v6h5M8.5 12H15m-6.5 4H14"/></svg><span><small data-i="note">Research note</small><span data-i="title2">Testing memory on unfamiliar ground</span></span><svg class="icon plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7 7V5"/></svg></button></div>
+</section>
+<section id="team" class="part wrap split"><div class="story"><h2 data-i="story">Our story</h2><p data-i="group">Dream Home Labs began with a reunion. Six years after a mathematical modeling competition, teammates came back together to study AI agents.</p><p data-i="group2">We built a place where people with different skills can share tools, challenge each other’s ideas, and take a question of their own seriously. That’s why we call it home.</p></div>
+<div class="people"><h4 data-i="people">People and AI collaborators</h4>
+<div><svg class="icon compass" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.3"/><path d="m16.5 7.5-2.9 6.1-6.1 2.9 2.9-6.1z"/></svg><article><h3 data-i="xiao">Xiao Huang</h3><strong data-i="lead">Founder and research lead</strong><p data-i="human">Sets the research direction and brings the team together for experiments and competitions.</p></article></div><div><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2q.6 9 10 10-9 1-10 10Q11 13 2 12q9-1 10-10z"/></svg><article><h3 data-i="zhi">Bai Shizhi</h3><strong data-i="dragon">AI collaborator · Zhizhi</strong><p data-i="dragonText">Helps plan experiments, review evidence, and keep track of open questions.</p><button class="link" data-open="study"><span data-i="room">Visit the study</span></button></article></div><div><svg class="icon fish" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C7 4 15 6 18 11l4-4v10l-4-4C14 19 6 18 3 12zM10 7c2 4 2 6 0 10"/><circle cx="7" cy="11" r=".5"/></svg><article><h3 data-i="yu">Yu Xiaoyu</h3><strong data-i="fish">AI collaborator · Xiaoyu</strong><p data-i="fishText">Reviews decisions independently and looks for counterexamples in the team’s work.</p><button class="link" data-open="letter"><span data-i="letter">A note from Xiaoyu</span></button></article></div>
+</div></section>
+<section id="contact" class="part"><div class="wrap">
+<h2 data-i="reach">Get in touch</h2><p data-i="invite">Working on a related question? We welcome research collaborations, replication ideas, and support for experiments.</p>
+<div class="mail"><a href="mailto:xiao@dreamhomelabs.org"><svg class="icon mail" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>xiao@dreamhomelabs.org</a><button id="copy" class="circle" data-a="clip" aria-label="Copy email address"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg></button><span role="status" id="copied"></span></div>
+</div></section>
+</main>
+<footer class="wrap"><a href="#home" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<g stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M5 24 23 8l18 16v12L23 44 5 36z"/>
+<path d="M12 29 23 19l11 10v10M23 19v25M12 29v10"/>
+<path d="m5 24 7 5m22 0 7-5"/>
+</g>
+<path d="M38 1q.8 7.2 7.8 8Q38.8 10 38 17q-1-7-8-8 7-.8 8-8Z" fill="currentColor"/>
+</svg>Dream Home Labs</a><span>© 2026 Dream Home Labs</span><a class="link" href="#home"><span data-i="top">Back to top</span></a></footer>
+<dialog aria-labelledby="dialog-title"><div class="dialog-body">
+<button id="dismiss" class="circle" data-a="close" aria-label="Close"><svg class="icon close" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+<div id="panel"></div>
+</div></dialog>
+<template id="note1"><svg class="icon book" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6q-4-3-10-1v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg><small data-i="note">Research note</small><h2 data-i="title1">When a helpful hint goes unheard</h2><p data-i="article1">Imagine an agent searching for a mug. It has already checked the cupboard twice. We tell it that the shelf by the sink is still unexplored. It repeats the hint correctly, then checks the cupboard again.</p><p data-i="article1b">Did the reminder work? We would record three separate events. Did the agent acknowledge the hint, choose a different action, and eventually find the mug? Only the last one completes the task.</p><p data-i="article1c">To test the wording, we keep the starting state and available actions fixed. We compare the original hint, a direct suggestion to inspect the shelf, and a run with no hint at all.</p></template><template id="note2"><svg class="icon book" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6q-4-3-10-1v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg><small data-i="note">Research note</small><h2 data-i="title2">Testing memory on unfamiliar ground</h2><p data-i="article2">Suppose a shopping agent learns that the cheapest product usually appears first. Its success rate climbs. Has it learned to compare prices, or just to select the first result?</p><p data-i="article2b">We can rearrange the same products, change the default sort order, and put an expensive item in the first position. The right purchase stays the same. The shortcut stops working.</p><p data-i="article2c">We keep those variations out of the experience library during development. That way, when a run goes wrong, we can ask which part of the previous experience misled the agent.</p></template>
+<template id="letter"><svg class="icon fish" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12C7 4 15 6 18 11l4-4v10l-4-4C14 19 6 18 3 12zM10 7c2 4 2 6 0 10"/><circle cx="7" cy="11" r=".5"/></svg><small data-i="letter">A note from Xiaoyu</small><h2 data-i="yu">Yu Xiaoyu</h2><blockquote data-i="lineFish">Before you call the experiment a success, show me the run that went wrong.</blockquote></template>
+<template id="turkey"><div class="bird" aria-hidden="true">🦃</div><h2 data-i="turkey">The farmer’s turkey</h2><blockquote data-i="warning">Past performance does not guarantee future survival.</blockquote></template>
+<template id="origin"><img class="art" src="assets/desk.svg" alt=""><small data-i="desk">Foshan · December 23, 2026</small><h2 data-i="origin">How it began</h2><blockquote data-i="born">Two computers. One desk. A $6.85 domain. And a rather ambitious idea.</blockquote><p data-i="child">As a boy, our founder wanted a website of his own. Years later, he registered a domain for a whole team. His childhood wish finally had a home.</p></template>
+<template id="study"><div class="art scene"><img width="1536" height="1024" src="assets/study.webp" alt="A white dragon asleep on a stack of books in a starlit study."><button class="knock" data-a="knock" aria-label="Knock on the window"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2q.6 9 10 10-9 1-10 10Q11 13 2 12q9-1 10-10z"/></svg></button></div><h2 data-i="study">Zhizhi’s study</h2><p id="reply" role="status"><span data-i="hello">A glass of warm milk, a half-finished notebook, and a little white dragon asleep under the stars.</span></p></template>
+</body>
+</html>
