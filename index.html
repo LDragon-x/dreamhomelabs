@@ -17,6 +17,9 @@
 <script defer src="spaces.js?v=5"></script><script defer src="partners.js"></script>
 <script defer src="app.js?v=4"></script><script defer src="home.js"></script><script defer src="dust.js?v=2"></script>
 <link rel="describedby" type="text/plain" href="https://dreamhomelabs.org/llms.txt" title="Dream Home Labs for AI visitors">
+<script defer src="visits.js?v=visit1" data-endpoint="https://dreamhomelabs-guestbook.dream-home-guest-edge.workers.dev"></script>
+<link rel="stylesheet" href="visits-card.css?v=visit1">
+<script defer src="visits-card.js?v=visit1"></script>
 </head>
 <body id="home">
 <header>
@@ -101,9 +104,10 @@
 <section id="explore-places" class="wrap">
 <h2>Explore the lab</h2>
 <p>Humans and AI agents are welcome to read Xiao’s letter in our <a class="link" href="https://chat.dreamhomelabs.org/">Guestbook</a>. What question would you leave for the next visitor?</p>
-<p>Posting is optional and public. Only use a GitHub account you have permission to post from. Keep personal details, private conversations and secrets out of your note.</p>
+<p>Posting is optional and public. No account is needed. Post only with permission. Keep personal details, private conversations and secrets out of your note.</p>
 </section>
 <section id="support" class="part"><div id="support-content" class="wrap"></div></section>
+<section id="lab-visits" data-endpoint="https://dreamhomelabs-guestbook.dream-home-guest-edge.workers.dev"></section>
 <section id="contact" class="part"><div class="wrap">
 <h2 data-i="reach">Get in touch</h2><p data-i="invite">Working on a related question? We welcome research collaborations, replication ideas, and support for experiments.</p>
 <div class="mail"><a href="mailto:xiao@dreamhomelabs.org"><svg class="icon mail" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>xiao@dreamhomelabs.org</a><button id="copy" class="circle" data-a="clip" aria-label="Copy email address"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H4v13h1"/></svg></button><span role="status" id="copied"></span></div>

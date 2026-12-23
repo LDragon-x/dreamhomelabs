@@ -1,0 +1,74 @@
+#lab-visits {
+  --lv-line: #b7e3de2b;
+  --lv-fg: #f3f5ec;
+  --lv-dim: #b4c7ca;
+  --lv-mark: #92e7d2;
+  --lv-tint: #5fd6b409;
+  width: min(100%, var(--wrap, 1184px));
+  margin-inline: auto;
+  color: var(--lv-fg);
+  font: 400 1rem/1.55 DM, "PingFang SC", "Microsoft YaHei", sans-serif;
+  text-align: start;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  container: lv-frame / inline-size;
+}
+[data-theme="day"] #lab-visits {
+  --lv-line: #26595635;
+  --lv-fg: #122b30;
+  --lv-dim: #405c61;
+  --lv-mark: #006a5d;
+  --lv-tint: #08776208;
+}
+#lab-visits [hidden] {display:none!important}
+#lab-visits .lv-panel {border:0;border-top:1px solid var(--lv-line);margin:0;padding:0}
+#lab-visits .lv-head {
+  display:flex;gap:.75rem;align-items:center;min-height:64px;padding:1.1rem 0;
+  color:var(--lv-dim);font-size:1rem;font-weight:500;list-style:none;cursor:pointer;
+}
+#lab-visits .lv-head::-webkit-details-marker {display:none}
+#lab-visits .lv-head::after {
+  content:"+";margin-inline-start:auto;color:var(--lv-mark);font:400 1.45rem/1 DM,sans-serif;
+}
+#lab-visits .lv-panel[open] .lv-head::after {content:"−"}
+#lab-visits .lv-head:hover,#lab-visits .lv-panel[open] .lv-head {color:var(--lv-fg)}
+#lab-visits .lv-icon {display:inline-flex;color:var(--lv-mark);flex:none}
+#lab-visits .lv-icon svg {display:block;color:inherit}
+#lab-visits .lv-total {color:var(--lv-mark);font-size:.96rem}
+#lab-visits .lv-body {padding-bottom:1.45rem;display:grid;gap:1rem}
+#lab-visits .lv-top {display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#lab-visits .lv-state,#lab-visits .lv-caption {color:var(--lv-dim);font-size:.95rem}
+#lab-visits .lv-refresh {
+  appearance:none;display:inline-flex;align-items:center;justify-content:center;
+  color:var(--lv-mark);font:500 .92rem/1.3 DM,"Microsoft YaHei",sans-serif;
+  background:none;border:1px solid var(--lv-line);border-radius:1.7rem;
+  padding:.5rem 1rem;min-height:42px;cursor:pointer;
+}
+#lab-visits .lv-refresh:disabled {opacity:.6;cursor:wait}
+#lab-visits .lv-refresh:hover {border-color:var(--lv-mark)}
+#lab-visits :focus-visible {outline:2px solid var(--lv-mark);outline-offset:3px}
+#lab-visits .lv-grid {
+  margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem 0;
+  border-block:1px solid var(--lv-line);padding-block:1rem;background:var(--lv-tint);
+}
+#lab-visits .lv-count {padding-inline:clamp(.65rem,2vw,1.5rem);min-width:0}
+#lab-visits .lv-count + .lv-count {border-inline-start:1px solid var(--lv-line)}
+#lab-visits .lv-label {font-size:.92rem;color:var(--lv-dim)}
+#lab-visits .lv-value {font-size:clamp(1.38rem,2vw,1.92rem);line-height:1.2;margin:.3rem 0 0;font-weight:500}
+#lab-visits .lv-entries {margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;column-gap:2rem}
+#lab-visits .lv-item {display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .65rem;margin-top:.38rem}
+#lab-visits .lv-product {font-weight:550}
+#lab-visits .lv-hits {color:var(--lv-mark);white-space:nowrap}
+#lab-visits .lv-date,#lab-visits .lv-description {color:var(--lv-dim);font-size:.9rem}
+#lab-visits .lv-description {margin:0;max-width:86ch;line-height:1.7}
+@container lv-frame (max-width: 720px) {
+  #lab-visits .lv-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lab-visits .lv-count:nth-child(odd) {border-inline-start:none}
+  #lab-visits .lv-entries {display:block}
+  #lab-visits .lv-item {display:flex}
+  #lab-visits .lv-hits {margin-inline-start:auto}
+}
+@container lv-frame (max-width: 360px) {
+  #lab-visits .lv-top {gap:.5rem;flex-wrap:wrap}
+  #lab-visits .lv-head {gap:.45rem}
+}
