@@ -61,6 +61,9 @@ menu.onclick=()=>{showLang(false);showMenu(!header.classList.contains('open'))};
 langButton.onclick=()=>{showMenu(false);showLang(options.hidden)};
 all('[data-lang]').forEach(button=>button.onclick=()=>{
   lang=button.dataset.lang;
+  if(location.protocol!=='file:' && new URLSearchParams(location.search).has('lang')){
+    const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url);
+  }
   save('labLang',lang);localize();showLang(false);langButton.focus({preventScroll:true});
 });
 theme.onclick=()=>{day=!day;save('labTheme',day?'day':'night');settings()};
