@@ -10,10 +10,10 @@
 <link rel="icon" href="assets/lab.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="assets/newsreader-latin-standard-normal.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="font" href="assets/newsreader-latin-standard-italic.woff2" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('labTheme')||'night'}catch{}</script>
 <script defer src="en.js"></script><script defer src="zh.js"></script><script defer src="de.js"></script><script defer src="ja.js"></script>
-<script defer src="app.js"></script><script defer src="dust.js"></script>
+<script defer src="app.js"></script><script defer src="dust.js?v=2"></script>
 </head>
 <body id="home">
 <header>
@@ -40,7 +40,8 @@
 <main>
 <section class="hero">
 <div class="sky">
-<img id="land" src="assets/night.webp" fetchpriority="high" alt="A point-cloud cabin with glowing windows floating in a sea of stars." width="1816" height="866">
+<img id="land" src="assets/night.webp" fetchpriority="high" alt="A point-cloud cabin with glowing windows floating in a sea of stars." width="1817" height="866">
+<canvas id="landscape" aria-hidden="true"></canvas>
 <canvas id="dust" aria-hidden="true"></canvas>
 <button id="window" data-a="knock" aria-label="Knock on the window"><span></span></button>
 </div>

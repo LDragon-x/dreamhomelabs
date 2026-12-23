@@ -40,11 +40,12 @@ nav a:hover,.link:hover,.tools button:hover,.brand:hover,nav a.current,summary:h
 #theme svg{width:22px;height:22px}
 #menu,.tools #menu,.moon,[data-theme=day] .sun,#menu .close,.open #menu .menu,.play,.paused .pause{display:none}
 [data-theme=day] .moon,.open #menu .close,.paused .play{display:block}
-.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(690px,max(51vw,91svh),1050px);padding:calc(var(--nav) + 53px) 0 104px;background:var(--sky);overflow:hidden}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(690px,max(51vw,91svh),min(66vw,1050px));padding:calc(var(--nav) + 53px) 0 104px;background:var(--sky);overflow:hidden}
 .sky{position:absolute;inset:0;z-index:-1;overflow:hidden}
-#land,#dust{position:absolute;inset:0;width:100%;height:100%;max-width:none}
-#land{object-fit:fill}
-#dust{pointer-events:none}
+#land,#landscape,#dust{position:absolute;inset:0;width:100%;height:100%;max-width:none;pointer-events:none}
+#land{object-fit:contain;mask-image:linear-gradient(transparent,#000 12%,#000 87%,transparent)}
+#landscape{opacity:0;transition:opacity .28s ease}
+.sky.painted #landscape{opacity:1}
 #window{position:absolute;width:8.8%;height:14%;top:42%;left:66.65%;background:transparent;border-radius:4px;cursor:pointer}
 #window span{position:absolute;inset:5%;opacity:0;background:#ffbd4c66;box-shadow:0 0 45px 15px #ffb95080;filter:blur(10px);transition:opacity .35s}
 #window:hover span,#window.tapped span{opacity:1}
@@ -152,7 +153,7 @@ html:has(dialog[open]){overflow:hidden}
 .error-page img{width:min(100%,490px);border-radius:24px;margin:0 auto 28px}
 .error-page h1{font-size:clamp(2rem,5vw,4rem)}
 .error-page p{margin-bottom:26px}
-@media(min-width:1750px){.hero{min-height:max(54vw,84svh)}}
+@media(min-width:1750px){.hero{min-height:clamp(51vw,84svh,63vw)}}
 @media(max-width:1150px){
 :root{--gutter:4.6vw;--nav:82px}
 nav{gap:1.85vw;font-size:.96rem}
@@ -213,7 +214,7 @@ html:is(:lang(zh),:lang(ja)) h1{font-size:clamp(1.7rem,8.7vw,4rem)}
 .sky{position:relative;order:2;width:100%;inset:auto;aspect-ratio:1.16;margin-top:-4vw;z-index:0;mask-image:linear-gradient(to bottom,transparent,#000 21%)}
 .hero{display:flex;flex-direction:column}
 .hero-content{position:relative;z-index:1}
-#land,#dust{width:187%;height:100%;left:-86%}
+#land{width:181%;height:100%;left:-81%}
 #window{left:38.6%;width:16.5%}
 #motion{bottom:17px;right:var(--gutter);width:37px;height:37px;z-index:2}
 .news .wrap{padding-block:20px;display:block}
